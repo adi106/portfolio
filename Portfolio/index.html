@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Aditya Bhattacharjee, Master of AI student in Hamilton, New Zealand, with IT support, customer service, hospitality, and barista skills." />
+  <title>Aditya Bhattacharjee | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#07111f',
+            navy: '#0a1d33',
+            fern: '#12b981',
+            amber: '#f6b94b',
+            mist: '#eaf4f1'
+          },
+          boxShadow: {
+            glow: '0 20px 70px rgba(18, 185, 129, 0.20)',
+            amber: '0 18px 50px rgba(246, 185, 75, 0.18)'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <style>
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(18, 185, 129, 0.18), transparent 34rem),
+        radial-gradient(circle at 85% 12%, rgba(246, 185, 75, 0.14), transparent 26rem),
+        linear-gradient(135deg, #07111f 0%, #0a1d33 48%, #081520 100%);
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.075);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.22);
+      backdrop-filter: blur(18px);
+    }
+
+    .neo {
+      border: 2px solid rgba(234, 244, 241, 0.88);
+      box-shadow: 8px 8px 0 rgba(246, 185, 75, 0.88);
+    }
+
+    .timeline-line::before {
+      content: "";
+      position: absolute;
+      left: 1rem;
+      top: 1.25rem;
+      bottom: 1.25rem;
+      width: 2px;
+      background: linear-gradient(to bottom, #12b981, rgba(246, 185, 75, 0.9), rgba(234, 244, 241, 0.1));
+    }
+
+    .typing-caret::after {
+      content: "";
+      display: inline-block;
+      width: 2px;
+      height: 1.1em;
+      margin-left: 0.25rem;
+      vertical-align: -0.18em;
+      background: #f6b94b;
+      animation: blink 0.85s steps(2, start) infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen text-mist antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/[0.72] backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8" aria-label="Primary navigation">
+      <a href="#top" class="flex items-center gap-3 text-sm font-black tracking-wide">
+        <span class="grid h-9 w-9 place-items-center rounded-lg bg-fern text-ink neo">AB</span>
+        <span>Aditya Bhattacharjee</span>
+      </a>
+      <div class="hidden items-center gap-6 text-sm font-semibold text-mist/[0.78] md:flex">
+        <a class="transition hover:text-amber" href="#about">About</a>
+        <a class="transition hover:text-amber" href="#skills">Skills</a>
+        <a class="transition hover:text-amber" href="#journey">Journey</a>
+        <a class="transition hover:text-amber" href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-amber px-4 py-2 text-sm font-extrabold text-ink transition hover:-translate-y-0.5 hover:bg-mist">
+        <i data-lucide="send" class="h-4 w-4"></i>
+        Connect
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="relative overflow-hidden px-4 pb-16 pt-28 sm:px-6 sm:pb-24 sm:pt-36 lg:px-8">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[1.06fr_0.94fr]">
+        <div>
+          <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/[0.15] bg-white/[0.08] px-4 py-2 text-sm font-bold text-mist/[0.86] backdrop-blur">
+            <i data-lucide="map-pin" class="h-4 w-4 text-fern"></i>
+            Hamilton, New Zealand
+          </div>
+          <h1 class="max-w-4xl text-5xl font-black leading-[0.98] tracking-normal text-white sm:text-6xl lg:text-7xl">
+            Hi, I'm Aditya Bhattacharjee
+          </h1>
+          <p class="mt-6 min-h-16 max-w-2xl text-xl font-semibold leading-relaxed text-mist/[0.86] sm:text-2xl">
+            <span id="typing" class="typing-caret text-amber">Master of AI Student</span>
+          </p>
+          <p class="mt-5 max-w-2xl text-base leading-8 text-mist/[0.72] sm:text-lg">
+            A practical tech problem-solver with customer-facing experience, certified beverage skills, and the flexibility to support fast-moving New Zealand teams.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-full bg-fern px-6 py-4 text-base font-black text-ink shadow-glow transition hover:-translate-y-1 hover:bg-mist">
+              <i data-lucide="handshake" class="h-5 w-5"></i>
+              Let's Connect
+            </a>
+            <a href="#journey" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/[0.18] bg-white/[0.08] px-6 py-4 text-base font-black text-white backdrop-blur transition hover:-translate-y-1 hover:border-amber hover:text-amber">
+              <i data-lucide="file-text" class="h-5 w-5"></i>
+              View My Resume
+            </a>
+          </div>
+        </div>
+
+        <div class="glass relative overflow-hidden rounded-[2rem] p-3 sm:p-4">
+          <div class="absolute right-5 top-5 z-10 rounded-2xl bg-amber px-4 py-3 text-sm font-black text-ink shadow-amber rotate-2">Part-time ready</div>
+          <div class="relative min-h-[34rem] overflow-hidden rounded-[1.5rem]">
+            <img src="profilepic.jpeg" alt="Professional portrait of Aditya Bhattacharjee" class="absolute inset-0 h-full w-full object-cover object-top" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/[0.20] to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+              <p class="text-sm font-bold uppercase tracking-[0.18em] text-fern">Profile Snapshot</p>
+              <h2 class="mt-2 text-3xl font-black text-white">AI mind. Service mindset.</h2>
+              <div class="mt-5 grid gap-3 sm:grid-cols-3">
+                <div class="rounded-2xl border border-white/10 bg-ink/[0.72] p-3 backdrop-blur">
+                  <p class="text-xs font-bold text-mist/60">Focus</p>
+                  <p class="mt-1 text-sm font-black text-white">AI @ Waikato</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-ink/[0.72] p-3 backdrop-blur">
+                  <p class="text-xs font-bold text-mist/60">Style</p>
+                  <p class="mt-1 text-sm font-black text-white">Calm, helpful</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-ink/[0.72] p-3 backdrop-blur">
+                  <p class="text-xs font-bold text-mist/60">Ready for</p>
+                  <p class="mt-1 text-sm font-black text-white">Service teams</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-8 flex items-center gap-3">
+          <span class="grid h-11 w-11 place-items-center rounded-xl bg-fern/[0.18] text-fern">
+            <i data-lucide="user-round-check" class="h-6 w-6"></i>
+          </span>
+          <div>
+            <p class="text-sm font-black uppercase tracking-[0.18em] text-amber">Quick Pitch</p>
+            <h2 class="text-3xl font-black text-white sm:text-4xl">Approachable, technical, ready to help</h2>
+          </div>
+        </div>
+        <div class="grid gap-4 md:grid-cols-3">
+          <article class="glass rounded-3xl p-6 transition hover:-translate-y-1 hover:border-fern/60">
+            <i data-lucide="brain-circuit" class="h-8 w-8 text-fern"></i>
+            <h3 class="mt-5 text-xl font-black text-white">Tech & Problem Solving</h3>
+            <p class="mt-3 leading-7 text-mist/[0.72]">Master of AI student at Waikato with a computer science foundation and a clear, methodical approach to fixing issues.</p>
+          </article>
+          <article class="glass rounded-3xl p-6 transition hover:-translate-y-1 hover:border-amber/60">
+            <i data-lucide="headphones" class="h-8 w-8 text-amber"></i>
+            <h3 class="mt-5 text-xl font-black text-white">People & Service Skills</h3>
+            <p class="mt-3 leading-7 text-mist/[0.72]">Experienced in IT support, customer service, documentation, and working across departments with patience and clarity.</p>
+          </article>
+          <article class="glass rounded-3xl p-6 transition hover:-translate-y-1 hover:border-mist/60">
+            <i data-lucide="coffee" class="h-8 w-8 text-mist"></i>
+            <h3 class="mt-5 text-xl font-black text-white">Adaptability</h3>
+            <p class="mt-3 leading-7 text-mist/[0.72]">Certified in barista and cocktail preparation, ready to step into team environments and learn local workflows quickly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p class="text-sm font-black uppercase tracking-[0.18em] text-fern">The Toolkit</p>
+            <h2 class="mt-2 text-3xl font-black text-white sm:text-4xl">Skills that work on the floor and behind the screen</h2>
+          </div>
+          <div class="rounded-2xl bg-amber px-4 py-3 text-sm font-black text-ink neo">Barista + Cocktail Certified</div>
+        </div>
+        <div class="grid gap-4 lg:grid-cols-4">
+          <article class="glass rounded-3xl p-6 lg:col-span-2">
+            <div class="mb-5 flex items-center gap-3">
+              <i data-lucide="monitor-cog" class="h-7 w-7 text-fern"></i>
+              <h3 class="text-xl font-black text-white">Tech & IT</h3>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <span class="rounded-full bg-fern/[0.15] px-4 py-2 text-sm font-bold text-fern">Basic IT Support</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">MS Office</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">Google Docs</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">Data Entry</span>
+            </div>
+          </article>
+          <article class="glass rounded-3xl p-6 lg:col-span-2">
+            <div class="mb-5 flex items-center gap-3">
+              <i data-lucide="users-round" class="h-7 w-7 text-amber"></i>
+              <h3 class="text-xl font-black text-white">Interpersonal</h3>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <span class="rounded-full bg-amber/[0.15] px-4 py-2 text-sm font-bold text-amber">Customer Service</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">Teamwork</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">Problem Solving</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">Time Management</span>
+            </div>
+          </article>
+          <article class="glass rounded-3xl p-6 lg:col-span-2">
+            <div class="mb-5 flex items-center gap-3">
+              <i data-lucide="martini" class="h-7 w-7 text-amber"></i>
+              <h3 class="text-xl font-black text-white">Certified</h3>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <span class="rounded-full bg-amber px-4 py-2 text-sm font-black text-ink">Barista Preparation</span>
+              <span class="rounded-full bg-fern/[0.15] px-4 py-2 text-sm font-bold text-fern">Beverage Service</span>
+              <span class="rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-mist">Cocktail Certification</span>
+            </div>
+          </article>
+          <article class="glass rounded-3xl p-6 lg:col-span-2">
+            <div class="mb-5 flex items-center gap-3">
+              <i data-lucide="languages" class="h-7 w-7 text-fern"></i>
+              <h3 class="text-xl font-black text-white">Languages</h3>
+            </div>
+            <div class="grid gap-3 sm:grid-cols-3">
+              <div class="rounded-2xl border border-white/10 bg-white/[0.08] p-4">
+                <p class="font-black text-white">Bengali</p>
+                <p class="text-sm text-mist/[0.62]">Native</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/[0.08] p-4">
+                <p class="font-black text-white">English</p>
+                <p class="text-sm text-mist/[0.62]">Professional</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/[0.08] p-4">
+                <p class="font-black text-white">Hindi</p>
+                <p class="text-sm text-mist/[0.62]">Conversational</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-8">
+          <p class="text-sm font-black uppercase tracking-[0.18em] text-amber">My Journey</p>
+          <h2 class="mt-2 text-3xl font-black text-white sm:text-4xl">Education and experience</h2>
+        </div>
+        <div class="grid gap-5 lg:grid-cols-2">
+          <article class="glass rounded-3xl p-6 sm:p-8">
+            <div class="mb-7 flex items-center gap-3">
+              <i data-lucide="graduation-cap" class="h-8 w-8 text-fern"></i>
+              <h3 class="text-2xl font-black text-white">Education</h3>
+            </div>
+            <div class="timeline-line relative space-y-6 pl-10">
+              <div class="relative">
+                <span class="absolute -left-[2.45rem] top-1 h-5 w-5 rounded-full border-4 border-ink bg-fern"></span>
+                <p class="text-sm font-black text-fern">2026 - Present</p>
+                <h4 class="mt-1 text-lg font-black text-white">Master of Artificial Intelligence</h4>
+                <p class="text-mist/[0.68]">University of Waikato</p>
+              </div>
+              <div class="relative">
+                <span class="absolute -left-[2.45rem] top-1 h-5 w-5 rounded-full border-4 border-ink bg-amber"></span>
+                <p class="text-sm font-black text-amber">2023</p>
+                <h4 class="mt-1 text-lg font-black text-white">M.Sc. in Computer Science</h4>
+                <p class="text-mist/[0.68]">Jahangirnagar University</p>
+              </div>
+              <div class="relative">
+                <span class="absolute -left-[2.45rem] top-1 h-5 w-5 rounded-full border-4 border-ink bg-mist"></span>
+                <p class="text-sm font-black text-mist/80">2021</p>
+                <h4 class="mt-1 text-lg font-black text-white">B.Sc. in CSE</h4>
+                <p class="text-mist/[0.68]">BAUST</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass rounded-3xl p-6 sm:p-8">
+            <div class="mb-7 flex items-center gap-3">
+              <i data-lucide="briefcase-business" class="h-8 w-8 text-amber"></i>
+              <h3 class="text-2xl font-black text-white">Experience</h3>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/[0.08] p-5">
+              <p class="text-sm font-black text-amber">2022 - 2026</p>
+              <h4 class="mt-1 text-xl font-black text-white">Junior IT Executive</h4>
+              <p class="mt-1 text-mist/[0.68]">Maksons Spinning Mills Limited</p>
+              <ul class="mt-5 space-y-4 text-mist/[0.76]">
+                <li class="flex gap-3">
+                  <i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-fern"></i>
+                  Troubleshot day-to-day IT issues for staff, helping teams stay productive with practical support.
+                </li>
+                <li class="flex gap-3">
+                  <i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-fern"></i>
+                  Maintained records and documentation so recurring tasks, fixes, and requests were easier to track.
+                </li>
+                <li class="flex gap-3">
+                  <i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-fern"></i>
+                  Collaborated with multiple departments, translating technical issues into clear next steps.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="glass overflow-hidden rounded-[2rem]">
+          <div class="grid lg:grid-cols-[0.95fr_1.05fr]">
+            <div class="bg-mist p-7 text-ink sm:p-10">
+              <p class="text-sm font-black uppercase tracking-[0.18em] text-fern">Availability</p>
+              <h2 class="mt-3 text-3xl font-black leading-tight sm:text-4xl">Available for part-time work</h2>
+              <p class="mt-5 text-lg font-semibold leading-8 text-ink/[0.72]">Including evenings, with full-time availability on weekends and holidays.</p>
+              <div class="mt-7 grid gap-3">
+                <div class="flex items-center gap-3 rounded-2xl bg-white p-4 font-bold">
+                  <i data-lucide="clock-3" class="h-5 w-5 text-fern"></i>
+                  Evening shifts
+                </div>
+                <div class="flex items-center gap-3 rounded-2xl bg-white p-4 font-bold">
+                  <i data-lucide="calendar-check" class="h-5 w-5 text-fern"></i>
+                  Weekends and holidays
+                </div>
+                <div class="flex items-center gap-3 rounded-2xl bg-white p-4 font-bold">
+                  <i data-lucide="store" class="h-5 w-5 text-fern"></i>
+                  Hospitality, retail, service, tech support
+                </div>
+              </div>
+            </div>
+            <div class="p-7 sm:p-10">
+              <p class="text-sm font-black uppercase tracking-[0.18em] text-amber">Contact</p>
+              <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Let's talk about the role</h2>
+              <div class="mt-7 grid gap-4">
+                <a href="mailto:adibhat350@gmail.com" class="group flex items-center justify-between gap-4 rounded-2xl border border-white/[0.12] bg-white/[0.08] p-5 transition hover:-translate-y-1 hover:border-fern">
+                  <span class="flex min-w-0 items-center gap-4">
+                    <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-fern/[0.16] text-fern">
+                      <i data-lucide="mail" class="h-6 w-6"></i>
+                    </span>
+                    <span class="min-w-0">
+                      <span class="block text-sm font-bold text-mist/[0.58]">Email</span>
+                      <span class="block break-all text-lg font-black text-white">adibhat350@gmail.com</span>
+                    </span>
+                  </span>
+                  <i data-lucide="arrow-up-right" class="h-5 w-5 shrink-0 text-mist/50 transition group-hover:text-fern"></i>
+                </a>
+                <a href="tel:+64XXXXXXXX" class="group flex items-center justify-between gap-4 rounded-2xl border border-white/[0.12] bg-white/[0.08] p-5 transition hover:-translate-y-1 hover:border-amber">
+                  <span class="flex min-w-0 items-center gap-4">
+                    <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber/[0.16] text-amber">
+                      <i data-lucide="phone" class="h-6 w-6"></i>
+                    </span>
+                    <span class="min-w-0">
+                      <span class="block text-sm font-bold text-mist/[0.58]">Phone</span>
+                      <span class="block break-all text-lg font-black text-white">+64 XXXXXXXX</span>
+                    </span>
+                  </span>
+                  <i data-lucide="arrow-up-right" class="h-5 w-5 shrink-0 text-mist/50 transition group-hover:text-amber"></i>
+                </a>
+              </div>
+              <form class="mt-6 grid gap-3" action="mailto:adibhat350@gmail.com" method="post" enctype="text/plain">
+                <div class="grid gap-3 sm:grid-cols-2">
+                  <input class="rounded-2xl border border-white/[0.12] bg-ink/50 px-4 py-3 font-semibold text-white outline-none transition placeholder:text-mist/40 focus:border-fern" name="name" placeholder="Your name" autocomplete="name" />
+                  <input class="rounded-2xl border border-white/[0.12] bg-ink/50 px-4 py-3 font-semibold text-white outline-none transition placeholder:text-mist/40 focus:border-fern" name="email" placeholder="Your email" type="email" autocomplete="email" />
+                </div>
+                <textarea class="min-h-28 rounded-2xl border border-white/[0.12] bg-ink/50 px-4 py-3 font-semibold text-white outline-none transition placeholder:text-mist/40 focus:border-fern" name="message" placeholder="Message"></textarea>
+                <button class="inline-flex items-center justify-center gap-2 rounded-full bg-amber px-6 py-4 font-black text-ink transition hover:-translate-y-1 hover:bg-mist" type="submit">
+                  <i data-lucide="send" class="h-5 w-5"></i>
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <footer class="py-8 text-center text-sm font-semibold text-mist/[0.54]">
+          References available on request.
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const roles = [
+      'Master of AI Student',
+      'Tech Enthusiast',
+      'Customer Service & Hospitality Pro'
+    ];
+
+    const typingTarget = document.getElementById('typing');
+    let roleIndex = 0;
+    let charIndex = 0;
+    let deleting = false;
+
+    function typeRole() {
+      const current = roles[roleIndex];
+      typingTarget.textContent = current.slice(0, charIndex);
+
+      if (!deleting && charIndex < current.length) {
+        charIndex += 1;
+        setTimeout(typeRole, 70);
+        return;
+      }
+
+      if (!deleting && charIndex === current.length) {
+        deleting = true;
+        setTimeout(typeRole, 1500);
+        return;
+      }
+
+      if (deleting && charIndex > 0) {
+        charIndex -= 1;
+        setTimeout(typeRole, 34);
+        return;
+      }
+
+      deleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      setTimeout(typeRole, 260);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        typeRole();
+      } else {
+        typingTarget.classList.remove('typing-caret');
+        typingTarget.textContent = roles.join(' | ');
+      }
+    });
+  </script>
+</body>
+</html>
